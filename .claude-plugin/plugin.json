@@ -1,0 +1,9 @@
+{
+  "name": "claude-skills-ugf",
+  "description": "Skills customizadas da Schweidson Advogados para o contencioso estratégico da Unimed Grande Florianópolis (UGF).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Luiz Schweidson",
+    "email": "lfschweidson@gmail.com"
+  }
+}
