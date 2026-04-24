@@ -1,0 +1,14 @@
+{
+  "name": "claude-skills-ugf",
+  "owner": {
+    "name": "Luiz Schweidson",
+    "email": "lfschweidson@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "claude-skills-ugf",
+      "source": ".",
+      "description": "Skills customizadas da Schweidson Advogados para contencioso UGF (peticoes, triagem PDPJ, performance êxito, pautas/memoriais, pesquisa jurisprudencial, assistente compras, assistente viagens)."
+    }
+  ]
+}
