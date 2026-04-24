@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "claude-skills-ugf",
-      "source": ".",
+      "source": "./plugins/claude-skills-ugf",
       "description": "Skills customizadas da Schweidson Advogados para contencioso UGF (peticoes, triagem PDPJ, performance êxito, pautas/memoriais, pesquisa jurisprudencial, assistente compras, assistente viagens)."
     }
   ]
